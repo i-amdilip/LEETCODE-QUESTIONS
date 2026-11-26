@@ -4,9 +4,9 @@ I’m practicing Data Structures and Algorithms (DSA) using Java and solving pro
 
 🔗 **LeetCode Profile:** [https://leetcode.com/u/iamdilip_/](https://leetcode.com/u/iamdilip_/)
 
-This repository contains my LeetCode solutions, covering arrays, mathematics, binary search, matrices, strings, linked lists, and other DSA concepts.
+This repository contains my LeetCode solutions, covering arrays, mathematics, binary search, matrices, strings, linked lists, stacks, and other DSA concepts.
 
-## 📚 Problems Solved (57)
+## 📚 Problems Solved (68)
 
 1. Majority Element — 169
 2. Contains Duplicate — 217
@@ -63,10 +63,20 @@ This repository contains my LeetCode solutions, covering arrays, mathematics, bi
 53. Rearrange Array Elements by Sign — 2149
 54. Length of Last Word — 58
 55. Sort Colors — 75
-56. Four Divisor - 1390
-57. Check if every row and every column contains all Numbers - 2133
-58. Harshad Number - 3099
-59. Valid Parentheses - 20
+56. Four Divisors — 1390
+57. Check if Every Row and Column Contains All Numbers — 2133
+58. Harshad Number — 3099
+59. Valid Parentheses — 20
+60. Fizz Buzz — 412
+61. Sum of Square Numbers — 633
+62. Minimum Common Value — 2540
+63. Check if All A's Appears Before All B's — 2124
+64. Squares of a Sorted Array — 977
+65. Remove All Adjacent Duplicates in String — 1047
+66. Minimum Moves to Equal Array Elements — 453
+67. Max Number of K-Sum Pairs — 1679
+68. Min Stack — 155
+
 ---
 
 **Language:** Java ☕
