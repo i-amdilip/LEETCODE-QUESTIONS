@@ -4,9 +4,9 @@ I’m practicing Data Structures and Algorithms (DSA) using Java and solving pro
 
 🔗 **LeetCode Profile:** [https://leetcode.com/u/iamdilip_/](https://leetcode.com/u/iamdilip_/)
 
-This repository contains my LeetCode solutions, covering arrays, mathematics, binary search, matrices, strings, linked lists, stacks, and other DSA concepts.
+This repository contains my LeetCode solutions, covering arrays, mathematics, binary search, matrices, strings, linked lists, stacks, hashmaps, hashsets, and other DSA concepts.
 
-## 📚 Problems Solved (68)
+## 📚 Problems Solved (83)
 
 1. Majority Element — 169
 2. Contains Duplicate — 217
@@ -76,6 +76,21 @@ This repository contains my LeetCode solutions, covering arrays, mathematics, bi
 66. Minimum Moves to Equal Array Elements — 453
 67. Max Number of K-Sum Pairs — 1679
 68. Min Stack — 155
+69. Two Sum II - Input Array Is Sorted — 167
+70. Valid Sudoku — 36
+71. Product of Array Except Self — 238
+72. Find Words Containing Character — 2942
+73. Minimum Moves to Equal Array Elements II — 462
+74. Valid Anagram — 242
+75. Baseball Game — 682
+76. Top K Frequent Elements — 347
+77. Valid Palindrome — 125
+78. Reverse String — 344
+79. Group Anagrams — 49
+80. Find the Difference — 389
+81. Binary Search — 704
+82. Rank Transform of an Array — 1331
+83. Check if All the Integers in a Range Are Covered — 1893
 
 ---
 
@@ -83,4 +98,4 @@ This repository contains my LeetCode solutions, covering arrays, mathematics, bi
 
 **Platform:** LeetCode
 
-*Learning consistently, solving problems, and improving one day at a time.*
+*Learning consistently, solving problems, and improving one day at a time.* 🚀
