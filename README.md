@@ -6,7 +6,7 @@ I’m practicing Data Structures and Algorithms (DSA) using Java and solving pro
 
 This repository contains my LeetCode solutions, covering arrays, mathematics, binary search, matrices, strings, linked lists, stacks, hashmaps, hashsets, and other DSA concepts.
 
-## 📚 Problems Solved (83)
+## 📚 Problems Solved (90)
 
 1. Majority Element — 169
 2. Contains Duplicate — 217
@@ -91,6 +91,13 @@ This repository contains my LeetCode solutions, covering arrays, mathematics, bi
 81. Binary Search — 704
 82. Rank Transform of an Array — 1331
 83. Check if All the Integers in a Range Are Covered — 1893
+84. Maximum Matching of Players With Trainers — 2410
+85. Pascal's Triangle — 118
+86. Set Matrix Zeroes — 73
+87. Longest Consecutive Sequence — 128
+88. Number of 1 Bits — 191
+89. Single Number — 136
+90. Container With Most Water — 11
 
 ---
 
