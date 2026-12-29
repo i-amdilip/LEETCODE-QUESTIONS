@@ -98,6 +98,16 @@ This repository contains my LeetCode solutions, covering arrays, mathematics, bi
 88. Number of 1 Bits — 191
 89. Single Number — 136
 90. Container With Most Water — 11
+91. Bitwise AND of Numbers Range — 201
+92. Sum of Two Integers — 371
+93. Add Binary — 67
+94. Missing Number — 268
+95. Counting Bits — 338
+96. Max Consecutive Ones — 485
+97. Valid Palindrome II — 680
+98. Reverse Words in a String — 151
+99. Count Primes — 204
+100. Reverse Bits — 190
 
 ---
 
