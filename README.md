@@ -108,6 +108,7 @@ This repository contains my LeetCode solutions, covering arrays, mathematics, bi
 98. Reverse Words in a String — 151
 99. Count Primes — 204
 100. Reverse Bits — 190
+101. Koko Eating Bananas - 875
 
 ---
 
