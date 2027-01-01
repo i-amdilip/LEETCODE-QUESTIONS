@@ -109,6 +109,8 @@ This repository contains my LeetCode solutions, covering arrays, mathematics, bi
 99. Count Primes — 204
 100. Reverse Bits — 190
 101. Koko Eating Bananas - 875
+102. Evaluate Reverse Polish Notation - 150
+103. Lemonade Change - 860
 
 ---
 
