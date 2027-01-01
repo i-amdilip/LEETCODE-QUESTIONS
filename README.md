@@ -111,6 +111,8 @@ This repository contains my LeetCode solutions, covering arrays, mathematics, bi
 101. Koko Eating Bananas - 875
 102. Evaluate Reverse Polish Notation - 150
 103. Lemonade Change - 860
+104. Guess Number Higher or Lower - 374
+
 
 ---
 
