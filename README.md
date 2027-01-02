@@ -112,6 +112,8 @@ This repository contains my LeetCode solutions, covering arrays, mathematics, bi
 102. Evaluate Reverse Polish Notation - 150
 103. Lemonade Change - 860
 104. Guess Number Higher or Lower - 374
+105. Second Largest Digit in a String - 1796
+106. Reverse String II - 541
 
 
 ---
